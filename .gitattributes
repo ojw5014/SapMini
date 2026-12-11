@@ -1,0 +1,6 @@
+*.stl binary
+*.usd binary
+*.usda text eol=lf
+*.xml text eol=lf
+*.urdf text eol=lf
+*.md text eol=lf

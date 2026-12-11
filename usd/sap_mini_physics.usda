@@ -1,0 +1,1085 @@
+#usda 1.0
+(
+    customLayerData = {
+        string sap_mini_exported = "2026-12-09 20:51:28"
+        string sap_mini_joint_order = "T1,T3,T5,T2,T4,T6,T7,T9,T11,T13,T15,T8,T10,T12,T14,T16"
+        string sap_mini_model_built = "2026-12-09 00:40:08"
+        string sap_mini_reference = "robots/sap_mini/model/model_reference.json"
+        string sap_mini_reference_made = "2026-12-09 20:03:39"
+        string sap_mini_source_xml = "robots/sap_mini/model/robot.xml"
+        string sap_mini_tool = "tools/usd_export.py"
+        string units = "m, kg, deg; drive stiffness N*m/deg, damping N*m*s/deg; physxJointAxis friction N*m, viscous N*m*s/deg"
+    }
+    defaultPrim = "sap_mini"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "sap_mini"
+{
+    def Scope "physics_materials"
+    {
+        def Material "friction_1" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 1
+            float physics:restitution = 0
+            float physics:staticFriction = 1
+        }
+    }
+
+    def Xform "base" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsArticulationRootAPI", "PhysxArticulationAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.011687, 0.000099, 0.078336)
+        float3 physics:diagonalInertia = (0.0010366156, 0.0009763479, 0.00042186957)
+        rel physics:filteredPairs = [
+            </sap_mini/link_12>,
+            </sap_mini/link_13>,
+            </sap_mini/link_14>,
+            </sap_mini/link_18>,
+            </sap_mini/link_19>,
+            </sap_mini/link_20>,
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.439496
+        quatf physics:principalAxes = (0.9999408, -0.000573488, 0.002527291, 0.010568599)
+        custom bool physxArticulation:enabledSelfCollisions = 1
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0.1539, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "trunk_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.10571402, 0.0813, 0.14515)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.01935701, 0, 0.072275, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Cube "head_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.0428, 0.03, 0.0445)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.0041, 0, 0.16255, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Xform "imu" (
+            customData = {
+                dictionary sap_mini = {
+                    bool site = 1
+                }
+            }
+        )
+        {
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.01195, 0, 0.039, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    def Xform "link_2" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.000357, -0.010953, -0.001288)
+        float3 physics:diagonalInertia = (0.000005535198, 0.000005051305, 0.000002967497)
+        float physics:mass = 0.029757
+        quatf physics:principalAxes = (0.70689034, -0.04760303, 0.008591625, 0.7056672)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.0431, 0.2834, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_3" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.000252, -0.004144, -0.028654)
+        float3 physics:diagonalInertia = (0.000008875959, 0.000008520748, 0.000003860292)
+        float physics:mass = 0.032248
+        quatf physics:principalAxes = (0.71235925, -0.057770077, 0.021207556, 0.6991117)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.0551, 0.2714, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_4" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.000547, 0.000619, -0.03804)
+        float3 physics:diagonalInertia = (0.000010811719, 0.000009929119, 0.000001559162)
+        rel physics:filteredPairs = </sap_mini/link_8>
+        float physics:mass = 0.015769
+        quatf physics:principalAxes = (0.9997594, -0.016504155, 0.014448096, 0.00022664)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.0594, 0.2286, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "right_forearm_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.019984268, 0.033, 0.09148812)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-2e-9, -2e-9, -0.03575593, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+    }
+
+    def Xform "link_6" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.000357, 0.010953, -0.001288)
+        float3 physics:diagonalInertia = (0.000005535198, 0.000005051305, 0.000002967497)
+        float physics:mass = 0.029757
+        quatf physics:principalAxes = (0.7056672, 0.008591625, -0.04760303, 0.70689034)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.0431, 0.2834, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_7" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.000252, 0.004144, -0.028654)
+        float3 physics:diagonalInertia = (0.000008875959, 0.000008520748, 0.000003860292)
+        float physics:mass = 0.032248
+        quatf physics:principalAxes = (0.6991117, 0.021207556, -0.057770077, 0.71235925)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.0551, 0.2714, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_8" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.000547, -0.000619, -0.03804)
+        float3 physics:diagonalInertia = (0.000010811719, 0.000009929119, 0.000001559162)
+        float physics:mass = 0.015769
+        quatf physics:principalAxes = (0.9997594, 0.016504155, 0.014448096, -0.00022664)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.0594, 0.2286, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "left_forearm_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.019984268, 0.033, 0.09148812)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-2e-9, 2e-9, -0.03575593, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+    }
+
+    def Xform "link_10" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.001099, 0, -0.018814)
+        float3 physics:diagonalInertia = (0.000006591, 0.000005331129, 0.000003845871)
+        float physics:mass = 0.034045
+        quatf physics:principalAxes = (0.69627506, 0.123292565, 0.123292565, 0.69627506)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.02, 0.1539, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_11" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.011424, -0.011975, 0)
+        float3 physics:diagonalInertia = (0.000001147, 0.000001145396, 4.15604e-7)
+        float physics:mass = 0.005957
+        quatf physics:principalAxes = (0.6272832, 0.32636756, -0.6272832, 0.32636756)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.02, 0.1395, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_12" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.00306, 0.010123, -0.035455)
+        float3 physics:diagonalInertia = (0.00007557307, 0.00007419927, 0.00001358166)
+        rel physics:filteredPairs = [
+            </sap_mini/link_13>,
+            </sap_mini/link_14>,
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.075185
+        quatf physics:principalAxes = (0.97737575, 0.14293914, -0.011705786, -0.15546069)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.059, 0.1395, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "right_thigh_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.0365, 0.0493, 0.09178224)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.00375, 0.01085, -0.03330888, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+    }
+
+    def Xform "link_13" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.00589, -0.00008, -0.033177)
+        float3 physics:diagonalInertia = (0.000012012178, 0.000009956282, 0.00000484654)
+        rel physics:filteredPairs = [
+            </sap_mini/link_14>,
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.03484
+        quatf physics:principalAxes = (0.9977184, -0.0422279, -0.052675176, -0.000333066)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.006, -0.04, 0.0705, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "right_shin_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.02679498, 0.034, 0.06649932)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.003402513, 0, -0.02325034, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+    }
+
+    def Xform "link_14_flex" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0)
+        float3 physics:diagonalInertia = (1e-7, 1e-7, 1e-7)
+        float physics:mass = 0.00002
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.04, 0.0225, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_14" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.010155, 0.0003, -0.017181)
+        float3 physics:diagonalInertia = (0.000018847139, 0.000015261547, 0.000005444314)
+        rel physics:filteredPairs = [
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.027453
+        quatf physics:principalAxes = (-0.009980559, 0.72139716, -0.017002122, 0.6922409)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.04, 0.0225, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "right_foot_body_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.08, 0.042, 0.0279846)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.011, 0, -0.0045077, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Cube "right_foot_heel_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.028, 0.044, 0.003)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.016, -0, -0.021, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Cube "right_foot_toe_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.0325, 0.044, 0.003)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.02625, -0, -0.021, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Xform "right_foot" (
+            customData = {
+                dictionary sap_mini = {
+                    bool site = 1
+                }
+            }
+        )
+        {
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.011, -0, -0.0225, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    def Xform "link_16" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.001099, 0, -0.018814)
+        float3 physics:diagonalInertia = (0.000006591, 0.000005331129, 0.000003845871)
+        float physics:mass = 0.034045
+        quatf physics:principalAxes = (0.69627506, 0.123292565, 0.123292565, 0.69627506)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.02, 0.1539, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_17" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.011424, 0.011975, 0)
+        float3 physics:diagonalInertia = (0.000001147, 0.000001145396, 4.15604e-7)
+        float physics:mass = 0.005957
+        quatf physics:principalAxes = (0.32636756, 0.6272832, -0.32636756, 0.6272832)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.02, 0.1395, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_18" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.00306, -0.010123, -0.035455)
+        float3 physics:diagonalInertia = (0.00007557307, 0.00007419927, 0.00001358166)
+        rel physics:filteredPairs = [
+            </sap_mini/link_19>,
+            </sap_mini/link_20>,
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.075185
+        quatf physics:principalAxes = (0.97737575, -0.14293914, -0.011705786, 0.15546069)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.059, 0.1395, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "left_thigh_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.0365, 0.0493, 0.09178224)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.00375, -0.01085, -0.03330888, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+    }
+
+    def Xform "link_19" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.00589, 0.00008, -0.033177)
+        float3 physics:diagonalInertia = (0.000012012178, 0.000009956282, 0.00000484654)
+        rel physics:filteredPairs = [
+            </sap_mini/link_20>,
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.03484
+        quatf physics:principalAxes = (0.9977184, 0.0422279, -0.052675176, 0.000333066)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.006, 0.04, 0.0705, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "left_shin_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.02679498, 0.034, 0.06649932)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.003402513, 0, -0.02325034, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+    }
+
+    def Xform "link_20_flex" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0, 0, 0)
+        float3 physics:diagonalInertia = (1e-7, 1e-7, 1e-7)
+        float physics:mass = 0.00002
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.04, 0.0225, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "link_20" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.010155, -0.0003, -0.017181)
+        float3 physics:diagonalInertia = (0.000018847139, 0.000015261547, 0.000005444314)
+        rel physics:filteredPairs = [
+            </sap_mini/link_4>,
+            </sap_mini/link_8>,
+        ]
+        float physics:mass = 0.027453
+        quatf physics:principalAxes = (0.009980559, 0.72139716, 0.017002122, 0.6922409)
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.04, 0.0225, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        def Cube "left_foot_body_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.08, 0.042, 0.0279846)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.011, 0, -0.0045077, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Cube "left_foot_heel_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.028, 0.044, 0.003)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.016, 0, -0.021, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Cube "left_foot_toe_collision" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </sap_mini/physics_materials/friction_1> (
+                bindMaterialAs = "weakerThanDescendants"
+            )
+            custom float physxCollision:contactOffset = 0.002
+            custom float physxCollision:restOffset = 0
+            uniform token purpose = "guide"
+            double size = 1
+            float3 xformOp:scale = (0.0325, 0.044, 0.003)
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.02625, 0, -0.021, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform", "xformOp:scale"]
+        }
+
+        def Xform "left_foot" (
+            customData = {
+                dictionary sap_mini = {
+                    bool site = 1
+                }
+            }
+        )
+        {
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.011, 0, -0.0225, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    def PhysicsRevoluteJoint "T1" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/base>
+        rel physics:body1 = </sap_mini/link_2>
+        point3f physics:localPos0 = (0, -0.0431, 0.1295)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -180.00002
+        float physics:upperLimit = 89.999985
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T3" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "X"
+        rel physics:body0 = </sap_mini/link_2>
+        rel physics:body1 = </sap_mini/link_3>
+        point3f physics:localPos0 = (0, -0.012, -0.012)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0, 0, 0, 1)
+        quatf physics:localRot1 = (0, 0, 0, 1)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 99.999985
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T5" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_3>
+        rel physics:body1 = </sap_mini/link_4>
+        point3f physics:localPos0 = (0, -0.0043, -0.0428)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -125.00002
+        float physics:upperLimit = 20.00001
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T2" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/base>
+        rel physics:body1 = </sap_mini/link_6>
+        point3f physics:localPos0 = (0, 0.0431, 0.1295)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -180.00002
+        float physics:upperLimit = 89.999985
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T4" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "X"
+        rel physics:body0 = </sap_mini/link_6>
+        rel physics:body1 = </sap_mini/link_7>
+        point3f physics:localPos0 = (0, 0.012, -0.012)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 99.999985
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T6" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_7>
+        rel physics:body1 = </sap_mini/link_8>
+        point3f physics:localPos0 = (0, 0.0043, -0.0428)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -125.00002
+        float physics:upperLimit = 20.00001
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T7" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </sap_mini/base>
+        rel physics:body1 = </sap_mini/link_10>
+        point3f physics:localPos0 = (0, -0.02, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -34.999985
+        float physics:upperLimit = 20.00001
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T9" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "X"
+        rel physics:body0 = </sap_mini/link_10>
+        rel physics:body1 = </sap_mini/link_11>
+        point3f physics:localPos0 = (0, 0, -0.0144)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -24.999983
+        float physics:upperLimit = 13.999995
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T11" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_11>
+        rel physics:body1 = </sap_mini/link_12>
+        point3f physics:localPos0 = (0, -0.039, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -99.999985
+        float physics:upperLimit = 44.999992
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T13" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_12>
+        rel physics:body1 = </sap_mini/link_13>
+        point3f physics:localPos0 = (-0.006, 0.019, -0.069)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 161.99998
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T15_flex" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "passive_spring"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = inf
+        float drive:angular:physics:stiffness = 0.03769911
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_13>
+        rel physics:body1 = </sap_mini/link_14_flex>
+        point3f physics:localPos0 = (0.006, 0, -0.048)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -17.000002
+        float physics:upperLimit = 17.000002
+        custom float physxJointAxis:angular:armature = 0.0002
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0
+        custom float physxJointAxis:angular:staticFrictionEffort = 0
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.00034906584
+    }
+
+    def PhysicsRevoluteJoint "T15" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_14_flex>
+        rel physics:body1 = </sap_mini/link_14>
+        point3f physics:localPos0 = (0, 0, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -44.999992
+        float physics:upperLimit = 44.999992
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T8" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </sap_mini/base>
+        rel physics:body1 = </sap_mini/link_16>
+        point3f physics:localPos0 = (0, 0.02, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -20.00001
+        float physics:upperLimit = 34.999985
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T10" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "X"
+        rel physics:body0 = </sap_mini/link_16>
+        rel physics:body1 = </sap_mini/link_17>
+        point3f physics:localPos0 = (0, 0, -0.0144)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -13.999995
+        float physics:upperLimit = 24.999983
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T12" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_17>
+        rel physics:body1 = </sap_mini/link_18>
+        point3f physics:localPos0 = (0, 0.039, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -99.999985
+        float physics:upperLimit = 44.999992
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T14" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_18>
+        rel physics:body1 = </sap_mini/link_19>
+        point3f physics:localPos0 = (-0.006, -0.019, -0.069)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = 0
+        float physics:upperLimit = 161.99998
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+
+    def PhysicsRevoluteJoint "T16_flex" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "passive_spring"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = inf
+        float drive:angular:physics:stiffness = 0.03769911
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_19>
+        rel physics:body1 = </sap_mini/link_20_flex>
+        point3f physics:localPos0 = (0.006, 0, -0.048)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -17.000002
+        float physics:upperLimit = 17.000002
+        custom float physxJointAxis:angular:armature = 0.0002
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0
+        custom float physxJointAxis:angular:staticFrictionEffort = 0
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.00034906584
+    }
+
+    def PhysicsRevoluteJoint "T16" (
+        prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysxJointAxisAPI:angular"]
+        customData = {
+            dictionary sap_mini = {
+                string kind = "servo"
+            }
+        }
+    )
+    {
+        float drive:angular:physics:damping = 0
+        float drive:angular:physics:maxForce = 1.3764
+        float drive:angular:physics:stiffness = 0.17976892
+        float drive:angular:physics:targetPosition = 0
+        uniform token drive:angular:physics:type = "force"
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </sap_mini/link_20_flex>
+        rel physics:body1 = </sap_mini/link_20>
+        point3f physics:localPos0 = (0, 0, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1, 0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -44.999992
+        float physics:upperLimit = 44.999992
+        custom float physxJointAxis:angular:armature = 0.0055
+        custom float physxJointAxis:angular:dynamicFrictionEffort = 0.055
+        custom float physxJointAxis:angular:staticFrictionEffort = 0.055
+        custom float physxJointAxis:angular:viscousFrictionCoefficient = 0.0073303827
+    }
+}
+

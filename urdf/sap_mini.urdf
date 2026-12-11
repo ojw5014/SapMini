@@ -1,0 +1,3083 @@
+<robot name="sap_mini">
+
+  <!-- ojw:inertials computed=true density=1050 version=1 -->
+
+  <link name="base_link">
+
+    <inertial>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+
+      <mass value="0.001000" />
+
+      <inertia ixx="0.000000100" ixy="0.000000000" ixz="0.000000000" iyy="0.000000100" iyz="0.000000000" izz="0.000000100" />
+
+    </inertial>
+
+  </link>
+
+  <link name="link_1">
+
+    <inertial>
+
+      <origin xyz="-0.011687 0.000099 0.232236" rpy="0 0 0" />
+
+      <mass value="0.439496" />
+
+      <inertia ixx="0.001036573" ixy="0.000001270" ixz="-0.000003101" iyy="0.000976374" iyz="-0.000000672" izz="0.000421886" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_battery_lb020.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_1">
+
+        <color rgba="0.169 0.361 0.671 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_battery_lb020.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_buck_display_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_2">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_buck_display_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_buck_terminal_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_3">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_buck_terminal_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_hub_3p_jst_a.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_4">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_hub_3p_jst_a.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_hub_3p_jst_b.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_5">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_hub_3p_jst_b.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_imu_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_6">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_imu_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_yaw_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_7">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_yaw_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_yaw_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_8">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_yaw_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_9">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_10">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_power_distribution_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_11">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_power_distribution_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_radxa_zero_class.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_12">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_radxa_zero_class.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_yaw_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_13">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_yaw_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_yaw_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_14">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_yaw_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_15">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_16">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_u2d2.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_17">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_u2d2.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_battery_hatch.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_18">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_battery_hatch.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_compact_buck_edge_clip.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_19">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_compact_buck_edge_clip.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_distribution_clip_left.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_20">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_distribution_clip_left.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_distribution_clip_right.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_21">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_distribution_clip_right.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_head.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_22">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_head.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_head_cap.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_23">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_head_cap.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_head_visor.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_24">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_head_visor.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_imu_slot_adapter.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_25">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_imu_slot_adapter.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_led_window.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_26">
+
+        <color rgba="0.200 0.851 0.871 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_led_window.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_neck.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_27">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_neck.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_pelvis_base.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_28">
+
+        <color rgba="0.835 0.843 0.859 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_pelvis_base.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_pelvis_lid.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_29">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_pelvis_lid.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_power_button.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_30">
+
+        <color rgba="0.784 0.098 0.118 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_power_button.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_rear_power_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_31">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_rear_power_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_slim_front_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_32">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_slim_front_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_torso_back.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_33">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_torso_back.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_torso_frame_radxa.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_34">
+
+        <color rgba="0.835 0.843 0.859 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_torso_frame_radxa.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_2">
+
+    <inertial>
+
+      <origin xyz="0.000357 -0.010953 -0.001288" rpy="0 0 0" />
+
+      <mass value="0.029757" />
+
+      <inertia ixx="0.000005045" ixy="0.000000011" ixz="0.000000114" iyy="0.000005519" iyz="-0.000000203" izz="0.000002990" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_bracket.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_43">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_bracket.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_44">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_3">
+
+    <inertial>
+
+      <origin xyz="-0.000252 -0.004144 -0.028654" rpy="0 0 0" />
+
+      <mass value="0.032248" />
+
+      <inertia ixx="0.000008509" ixy="0.000000034" ixz="0.000000233" iyy="0.000008813" iyz="-0.000000557" izz="0.000003935" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_elbow_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_54">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_elbow_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_roll_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_55">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shoulder_roll_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_upper_arm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_56">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_upper_arm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_4">
+
+    <inertial>
+
+      <origin xyz="-0.000547 0.000619 -0.038040" rpy="0 0 0" />
+
+      <mass value="0.015769" />
+
+      <inertia ixx="0.000010804" ixy="-0.000000008" ixz="-0.000000267" iyy="0.000009920" iyz="-0.000000276" izz="0.000001576" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_elbow_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_65">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_elbow_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_forearm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_66">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_forearm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hand.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_67">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hand.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_5">
+
+    <inertial>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+
+      <mass value="0.001000" />
+
+      <inertia ixx="0.000000100" ixy="0.000000000" ixz="0.000000000" iyy="0.000000100" iyz="0.000000000" izz="0.000000100" />
+
+    </inertial>
+
+  </link>
+
+  <link name="link_6">
+
+    <inertial>
+
+      <origin xyz="0.000357 0.010953 -0.001288" rpy="0 0 0" />
+
+      <mass value="0.029757" />
+
+      <inertia ixx="0.000005045" ixy="-0.000000011" ixz="0.000000114" iyy="0.000005519" iyz="0.000000203" izz="0.000002990" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_bracket.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_81">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_bracket.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_82">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.043100 -0.283400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_7">
+
+    <inertial>
+
+      <origin xyz="-0.000252 0.004144 -0.028654" rpy="0 0 0" />
+
+      <mass value="0.032248" />
+
+      <inertia ixx="0.000008509" ixy="-0.000000034" ixz="0.000000233" iyy="0.000008813" iyz="0.000000557" izz="0.000003935" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_elbow_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_92">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_elbow_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_roll_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_93">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shoulder_roll_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_upper_arm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_94">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.055100 -0.271400" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_upper_arm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_8">
+
+    <inertial>
+
+      <origin xyz="-0.000547 -0.000619 -0.038040" rpy="0 0 0" />
+
+      <mass value="0.015769" />
+
+      <inertia ixx="0.000010804" ixy="0.000000008" ixz="-0.000000267" iyy="0.000009920" iyz="0.000000276" izz="0.000001576" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_elbow_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_103">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_elbow_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_forearm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_104">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_forearm.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hand.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_105">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059400 -0.228600" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hand.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_9">
+
+    <inertial>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+
+      <mass value="0.001000" />
+
+      <inertia ixx="0.000000100" ixy="0.000000000" ixz="0.000000000" iyy="0.000000100" iyz="0.000000000" izz="0.000000100" />
+
+    </inertial>
+
+  </link>
+
+  <link name="link_10">
+
+    <inertial>
+
+      <origin xyz="0.001099 0.000000 -0.018814" rpy="0 0 0" />
+
+      <mass value="0.034045" />
+
+      <inertia ixx="0.000005156" ixy="0.000000000" ixz="-0.000000479" iyy="0.000006591" iyz="0.000000000" izz="0.000004021" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_roll_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_117">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_roll_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_118">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_119">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_11">
+
+    <inertial>
+
+      <origin xyz="0.011424 -0.011975 0.000000" rpy="0 0 0" />
+
+      <mass value="0.005957" />
+
+      <inertia ixx="0.000000905" ixy="-0.000000343" ixz="0.000000000" iyy="0.000000656" iyz="0.000000000" izz="0.000001147" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.020000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_127">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.020000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_12">
+
+    <inertial>
+
+      <origin xyz="0.003060 0.010123 -0.035455" rpy="0 0 0" />
+
+      <mass value="0.075185" />
+
+      <inertia ixx="0.000075168" ixy="-0.000001527" ixz="0.000003885" iyy="0.000069719" iyz="0.000016038" izz="0.000018467" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_pitch_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_135">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_pitch_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_136">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_137">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_hip_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_knee_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_138">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_knee_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_thigh.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_139">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_thigh.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_140">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_13">
+
+    <inertial>
+
+      <origin xyz="0.005890 -0.000080 -0.033177" rpy="0 0 0" />
+
+      <mass value="0.034840" />
+
+      <inertia ixx="0.000011933" ixy="0.000000053" ixz="0.000000747" iyy="0.000009920" iyz="-0.000000426" izz="0.000004962" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.006000 0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_ankle_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_149">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.006000 0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_ankle_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.006000 0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_knee_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_150">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.006000 0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_knee_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.006000 0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shin.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_151">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.006000 0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_shin.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_14">
+
+    <inertial>
+
+      <origin xyz="0.010155 0.000300 -0.017181" rpy="0 0 0" />
+
+      <mass value="0.027453" />
+
+      <inertia ixx="0.000005468" ixy="0.000000084" ixz="0.000000553" iyy="0.000015266" iyz="-0.000000141" izz="0.000018819" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_ankle_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_159">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_ankle_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_foot.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_160">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_foot.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_sole_heel.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_161">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_sole_heel.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_sole_toe.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_162">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_r_sole_toe.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_15">
+
+    <inertial>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0 0 0" />
+
+      <mass value="0.001000" />
+
+      <inertia ixx="0.000000100" ixy="0.000000000" ixz="0.000000000" iyy="0.000000100" iyz="0.000000000" izz="0.000000100" />
+
+    </inertial>
+
+  </link>
+
+  <link name="link_16">
+
+    <inertial>
+
+      <origin xyz="0.001099 0.000000 -0.018814" rpy="0 0 0" />
+
+      <mass value="0.034045" />
+
+      <inertia ixx="0.000005156" ixy="0.000000000" ixz="-0.000000479" iyy="0.000006591" iyz="0.000000000" izz="0.000004021" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_roll_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_173">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_roll_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_174">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_roll_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_175">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.020000 -0.153900" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_17">
+
+    <inertial>
+
+      <origin xyz="0.011424 0.011975 0.000000" rpy="0 0 0" />
+
+      <mass value="0.005957" />
+
+      <inertia ixx="0.000000905" ixy="0.000000343" ixz="0.000000000" iyy="0.000000656" iyz="0.000000000" izz="0.000001147" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.020000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_183">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.020000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_18">
+
+    <inertial>
+
+      <origin xyz="0.003060 -0.010123 -0.035455" rpy="0 0 0" />
+
+      <mass value="0.075185" />
+
+      <inertia ixx="0.000075168" ixy="0.000001527" ixz="0.000003885" iyy="0.000069719" iyz="-0.000016038" izz="0.000018467" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_pitch_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_191">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_pitch_bearing.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_192">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_193">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_hip_pitch_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_knee_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_194">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_knee_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_thigh.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_195">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_thigh.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_196">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_19">
+
+    <inertial>
+
+      <origin xyz="0.005890 0.000080 -0.033177" rpy="0 0 0" />
+
+      <mass value="0.034840" />
+
+      <inertia ixx="0.000011933" ixy="-0.000000053" ixz="0.000000747" iyy="0.000009920" iyz="0.000000426" izz="0.000004962" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.006000 -0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_ankle_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_205">
+
+        <color rgba="0.169 0.176 0.192 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.006000 -0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_ankle_servo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.006000 -0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_knee_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_206">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.006000 -0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_knee_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.006000 -0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shin.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_207">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.006000 -0.040000 -0.070500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_shin.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <link name="link_20">
+
+    <inertial>
+
+      <origin xyz="0.010155 -0.000300 -0.017181" rpy="0 0 0" />
+
+      <mass value="0.027453" />
+
+      <inertia ixx="0.000005468" ixy="-0.000000084" ixz="0.000000553" iyy="0.000015266" iyz="0.000000141" izz="0.000018819" />
+
+    </inertial>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_ankle_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_215">
+
+        <color rgba="0.624 0.635 0.659 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_ankle_idler.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_foot.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_216">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_foot.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_sole_heel.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_217">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_sole_heel.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_sole_toe.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_218">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 -0.040000 -0.022500" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v10_l_sole_toe.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+  </link>
+
+  <joint name="T1" type="revolute">
+
+    <parent link="link_1" />
+
+    <child link="link_2" />
+
+    <origin xyz="0.000000 -0.043100 0.283400" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-3.141593" upper="1.570796" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T3" type="revolute">
+
+    <parent link="link_2" />
+
+    <child link="link_3" />
+
+    <origin xyz="0.000000 -0.012000 -0.012000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="-1.000000 0.000000 0.000000" />
+
+    <limit lower="0.000000" upper="1.745329" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T5" type="revolute">
+
+    <parent link="link_3" />
+
+    <child link="link_4" />
+
+    <origin xyz="0.000000 -0.004300 -0.042800" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-2.181662" upper="0.349066" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T2" type="revolute">
+
+    <parent link="link_5" />
+
+    <child link="link_6" />
+
+    <origin xyz="0.000000 0.043100 0.283400" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-3.141593" upper="1.570796" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T4" type="revolute">
+
+    <parent link="link_6" />
+
+    <child link="link_7" />
+
+    <origin xyz="0.000000 0.012000 -0.012000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="1.000000 0.000000 0.000000" />
+
+    <limit lower="0.000000" upper="1.745329" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T6" type="revolute">
+
+    <parent link="link_7" />
+
+    <child link="link_8" />
+
+    <origin xyz="0.000000 0.004300 -0.042800" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-2.181662" upper="0.349066" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T7" type="revolute">
+
+    <parent link="link_9" />
+
+    <child link="link_10" />
+
+    <origin xyz="0.000000 -0.020000 0.153900" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 0.000000 1.000000" />
+
+    <limit lower="-0.610865" upper="0.349066" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T9" type="revolute">
+
+    <parent link="link_10" />
+
+    <child link="link_11" />
+
+    <origin xyz="0.000000 0.000000 -0.014400" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="1.000000 0.000000 0.000000" />
+
+    <limit lower="-0.436332" upper="0.244346" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T11" type="revolute">
+
+    <parent link="link_11" />
+
+    <child link="link_12" />
+
+    <origin xyz="0.000000 -0.039000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-1.745329" upper="0.785398" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T13" type="revolute">
+
+    <parent link="link_12" />
+
+    <child link="link_13" />
+
+    <origin xyz="-0.006000 0.019000 -0.069000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="0.000000" upper="2.827433" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T15" type="revolute">
+
+    <parent link="link_13" />
+
+    <child link="link_14" />
+
+    <origin xyz="0.006000 0.000000 -0.048000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-0.785398" upper="0.785398" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T8" type="revolute">
+
+    <parent link="link_15" />
+
+    <child link="link_16" />
+
+    <origin xyz="0.000000 0.020000 0.153900" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 0.000000 1.000000" />
+
+    <limit lower="-0.349066" upper="0.610865" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T10" type="revolute">
+
+    <parent link="link_16" />
+
+    <child link="link_17" />
+
+    <origin xyz="0.000000 0.000000 -0.014400" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="1.000000 0.000000 0.000000" />
+
+    <limit lower="-0.244346" upper="0.436332" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T12" type="revolute">
+
+    <parent link="link_17" />
+
+    <child link="link_18" />
+
+    <origin xyz="0.000000 0.039000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-1.745329" upper="0.785398" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T14" type="revolute">
+
+    <parent link="link_18" />
+
+    <child link="link_19" />
+
+    <origin xyz="-0.006000 -0.019000 -0.069000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="0.000000" upper="2.827433" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="T16" type="revolute">
+
+    <parent link="link_19" />
+
+    <child link="link_20" />
+
+    <origin xyz="0.006000 0.000000 -0.048000" rpy="0.000000 0.000000 0.000000" />
+
+    <axis xyz="0.000000 1.000000 0.000000" />
+
+    <limit lower="-0.785398" upper="0.785398" effort="1.376400" velocity="12.553804" />
+
+  </joint>
+
+  <joint name="base_to_link_1_fixed" type="fixed">
+
+    <parent link="base_link" />
+
+    <child link="link_1" />
+
+    <origin xyz="0 0 0" rpy="0 0 0" />
+
+  </joint>
+
+  <joint name="base_to_link_5_fixed" type="fixed">
+
+    <parent link="base_link" />
+
+    <child link="link_5" />
+
+    <origin xyz="0 0 0" rpy="0 0 0" />
+
+  </joint>
+
+  <joint name="base_to_link_9_fixed" type="fixed">
+
+    <parent link="base_link" />
+
+    <child link="link_9" />
+
+    <origin xyz="0 0 0" rpy="0 0 0" />
+
+  </joint>
+
+  <joint name="base_to_link_15_fixed" type="fixed">
+
+    <parent link="base_link" />
+
+    <child link="link_15" />
+
+    <origin xyz="0 0 0" rpy="0 0 0" />
+
+  </joint>
+
+</robot>
