@@ -20,11 +20,11 @@
 
     <inertial>
 
-      <origin xyz="-0.011687 0.000099 0.232236" rpy="0 0 0" />
+      <origin xyz="-0.012046 -0.000487 0.235060" rpy="0 0 0" />
 
-      <mass value="0.439496" />
+      <mass value="0.465174" />
 
-      <inertia ixx="0.001036573" ixy="0.000001270" ixz="-0.000003101" iyy="0.000976374" iyz="-0.000000672" izz="0.000421886" />
+      <inertia ixx="0.001173840" ixy="-0.000008677" ixz="-0.000028798" iyy="0.001126026" iyz="-0.000001834" izz="0.000452970" />
 
     </inertial>
 
@@ -334,36 +334,6 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_power_distribution_photo.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_11">
-
-        <color rgba="0.180 0.490 0.310 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_power_distribution_photo.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
         <mesh filename="../meshes/s1v10_radxa_zero_class.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
@@ -604,156 +574,6 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_distribution_clip_left.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_20">
-
-        <color rgba="0.149 0.153 0.165 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_distribution_clip_left.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_distribution_clip_right.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_21">
-
-        <color rgba="0.149 0.153 0.165 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_distribution_clip_right.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_head.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_22">
-
-        <color rgba="0.902 0.906 0.918 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_head.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_head_cap.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_23">
-
-        <color rgba="0.149 0.153 0.165 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_head_cap.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_head_visor.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_24">
-
-        <color rgba="0.149 0.153 0.165 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_head_visor.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
         <mesh filename="../meshes/s1v10_imu_slot_adapter.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
@@ -803,36 +623,6 @@
       <geometry>
 
         <mesh filename="../meshes/s1v10_led_window.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_neck.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_27">
-
-        <color rgba="0.902 0.906 0.918 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_neck.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -964,7 +754,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_slim_front_cover.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_slim_front_cover.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -982,7 +772,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_slim_front_cover.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_slim_front_cover.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1043,6 +833,216 @@
       <geometry>
 
         <mesh filename="../meshes/s1v10_torso_frame_radxa.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_head_cam.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_0">
+
+        <color rgba="0.902 0.906 0.918 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_head_cam.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_head_hat.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_1">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_head_hat.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_cam_rpi_cm3.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_2">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_cam_rpi_cm3.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_buck_pd_usb_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_3">
+
+        <color rgba="0.180 0.490 0.310 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_buck_pd_usb_photo.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_pd_clip_left.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_4">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_pd_clip_left.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_pd_clip_right.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_5">
+
+        <color rgba="0.149 0.153 0.165 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_pd_clip_right.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+    </collision>
+
+    <visual>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_rear_carrier.stl" scale="0.001000 0.001000 0.001000" />
+
+      </geometry>
+
+      <material name="mat_mesh_v17_6">
+
+        <color rgba="0.835 0.843 0.859 1.0" />
+
+      </material>
+
+    </visual>
+
+    <collision>
+
+      <origin xyz="0.000000 0.000000 0.000000" rpy="0.000000 0.000000 0.000000" />
+
+      <geometry>
+
+        <mesh filename="../meshes/s1v17_rear_carrier.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1646,11 +1646,11 @@
 
     <inertial>
 
-      <origin xyz="0.001099 0.000000 -0.018814" rpy="0 0 0" />
+      <origin xyz="0.001247 0.000000 -0.018719" rpy="0 0 0" />
 
-      <mass value="0.034045" />
+      <mass value="0.033811" />
 
-      <inertia ixx="0.000005156" ixy="0.000000000" ixz="-0.000000479" iyy="0.000006591" iyz="0.000000000" izz="0.000004021" />
+      <inertia ixx="0.000005154" ixy="-0.000000000" ixz="-0.000000455" iyy="0.000006551" iyz="-0.000000000" izz="0.000003940" />
 
     </inertial>
 
@@ -1720,7 +1720,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_r_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_r_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1738,7 +1738,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_r_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_r_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1750,11 +1750,11 @@
 
     <inertial>
 
-      <origin xyz="0.011424 -0.011975 0.000000" rpy="0 0 0" />
+      <origin xyz="0.013355 -0.012409 -0.001646" rpy="0 0 0" />
 
-      <mass value="0.005957" />
+      <mass value="0.007724" />
 
-      <inertia ixx="0.000000905" ixy="-0.000000343" ixz="0.000000000" iyy="0.000000656" iyz="0.000000000" izz="0.000001147" />
+      <inertia ixx="0.000001194" ixy="-0.000000331" ixz="-0.000000030" iyy="0.000000884" iyz="-0.000000083" izz="0.000001324" />
 
     </inertial>
 
@@ -1764,7 +1764,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_r_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_r_hip_l_reinf.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1782,7 +1782,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_r_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_r_hip_l_reinf.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1794,11 +1794,11 @@
 
     <inertial>
 
-      <origin xyz="0.003060 0.010123 -0.035455" rpy="0 0 0" />
+      <origin xyz="0.002729 0.010723 -0.036517" rpy="0 0 0" />
 
-      <mass value="0.075185" />
+      <mass value="0.071691" />
 
-      <inertia ixx="0.000075168" ixy="-0.000001527" ixz="0.000003885" iyy="0.000069719" iyz="0.000016038" izz="0.000018467" />
+      <inertia ixx="0.000071834" ixy="-0.000001644" ixz="0.000004252" iyy="0.000067181" iyz="0.000014747" izz="0.000016626" />
 
     </inertial>
 
@@ -1827,36 +1827,6 @@
       <geometry>
 
         <mesh filename="../meshes/s1v10_r_hip_pitch_bearing.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_r_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_136">
-
-        <color rgba="0.902 0.906 0.918 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_r_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1928,7 +1898,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_r_thigh.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_r_thigh.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -1946,37 +1916,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_r_thigh.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_r_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_140">
-
-        <color rgba="0.902 0.906 0.918 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_r_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_r_thigh.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2240,11 +2180,11 @@
 
     <inertial>
 
-      <origin xyz="0.001099 0.000000 -0.018814" rpy="0 0 0" />
+      <origin xyz="0.001247 -0.000000 -0.018719" rpy="0 0 0" />
 
-      <mass value="0.034045" />
+      <mass value="0.033811" />
 
-      <inertia ixx="0.000005156" ixy="0.000000000" ixz="-0.000000479" iyy="0.000006591" iyz="0.000000000" izz="0.000004021" />
+      <inertia ixx="0.000005154" ixy="0.000000000" ixz="-0.000000455" iyy="0.000006551" iyz="0.000000000" izz="0.000003940" />
 
     </inertial>
 
@@ -2314,7 +2254,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_l_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_l_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2332,7 +2272,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_l_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_l_hip_yaw_link.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2344,11 +2284,11 @@
 
     <inertial>
 
-      <origin xyz="0.011424 0.011975 0.000000" rpy="0 0 0" />
+      <origin xyz="0.013355 0.012409 -0.001646" rpy="0 0 0" />
 
-      <mass value="0.005957" />
+      <mass value="0.007724" />
 
-      <inertia ixx="0.000000905" ixy="0.000000343" ixz="0.000000000" iyy="0.000000656" iyz="0.000000000" izz="0.000001147" />
+      <inertia ixx="0.000001194" ixy="0.000000331" ixz="-0.000000030" iyy="0.000000884" iyz="0.000000083" izz="0.000001324" />
 
     </inertial>
 
@@ -2358,7 +2298,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_l_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_l_hip_l_reinf.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2376,7 +2316,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_l_hip_l.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_l_hip_l_reinf.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2388,11 +2328,11 @@
 
     <inertial>
 
-      <origin xyz="0.003060 -0.010123 -0.035455" rpy="0 0 0" />
+      <origin xyz="0.002729 -0.010723 -0.036517" rpy="0 0 0" />
 
-      <mass value="0.075185" />
+      <mass value="0.071691" />
 
-      <inertia ixx="0.000075168" ixy="0.000001527" ixz="0.000003885" iyy="0.000069719" iyz="-0.000016038" izz="0.000018467" />
+      <inertia ixx="0.000071834" ixy="0.000001644" ixz="0.000004252" iyy="0.000067181" iyz="-0.000014747" izz="0.000016626" />
 
     </inertial>
 
@@ -2421,36 +2361,6 @@
       <geometry>
 
         <mesh filename="../meshes/s1v10_l_hip_pitch_bearing.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_l_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_192">
-
-        <color rgba="0.902 0.906 0.918 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_l_hip_pitch_cap.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2522,7 +2432,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_l_thigh.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_l_thigh.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 
@@ -2540,37 +2450,7 @@
 
       <geometry>
 
-        <mesh filename="../meshes/s1v10_l_thigh.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-    </collision>
-
-    <visual>
-
-      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_l_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
-
-      </geometry>
-
-      <material name="mat_mesh_196">
-
-        <color rgba="0.902 0.906 0.918 1.0" />
-
-      </material>
-
-    </visual>
-
-    <collision>
-
-      <origin xyz="0.000000 -0.059000 -0.139500" rpy="0.000000 0.000000 0.000000" />
-
-      <geometry>
-
-        <mesh filename="../meshes/s1v10_l_thigh_cover.stl" scale="0.001000 0.001000 0.001000" />
+        <mesh filename="../meshes/s1v17_l_thigh.stl" scale="0.001000 0.001000 0.001000" />
 
       </geometry>
 

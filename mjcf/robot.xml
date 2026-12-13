@@ -31,7 +31,6 @@
     <mesh name="s1v10_l_hip_yaw_servo" file="s1v10_l_hip_yaw_servo.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_shoulder_bearing" file="s1v10_l_shoulder_bearing.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_shoulder_pitch_servo" file="s1v10_l_shoulder_pitch_servo.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_power_distribution_photo" file="s1v10_power_distribution_photo.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_radxa_zero_class" file="s1v10_radxa_zero_class.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_hip_yaw_bearing" file="s1v10_r_hip_yaw_bearing.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_hip_yaw_servo" file="s1v10_r_hip_yaw_servo.stl" scale="0.001 0.001 0.001" />
@@ -40,19 +39,13 @@
     <mesh name="s1v10_u2d2" file="s1v10_u2d2.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_battery_hatch" file="s1v10_battery_hatch.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_compact_buck_edge_clip" file="s1v10_compact_buck_edge_clip.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_distribution_clip_left" file="s1v10_distribution_clip_left.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_distribution_clip_right" file="s1v10_distribution_clip_right.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_head" file="s1v10_head.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_head_cap" file="s1v10_head_cap.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_head_visor" file="s1v10_head_visor.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_imu_slot_adapter" file="s1v10_imu_slot_adapter.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_led_window" file="s1v10_led_window.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_neck" file="s1v10_neck.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_pelvis_base" file="s1v10_pelvis_base.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_pelvis_lid" file="s1v10_pelvis_lid.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_power_button" file="s1v10_power_button.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_rear_power_cover" file="s1v10_rear_power_cover.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_slim_front_cover" file="s1v10_slim_front_cover.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_slim_front_cover" file="s1v17_slim_front_cover.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_torso_back" file="s1v10_torso_back.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_torso_frame_radxa" file="s1v10_torso_frame_radxa.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_shoulder_bracket" file="s1v10_r_shoulder_bracket.stl" scale="0.001 0.001 0.001" />
@@ -73,14 +66,12 @@
     <mesh name="s1v10_l_hand" file="s1v10_l_hand.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_hip_roll_bearing" file="s1v10_r_hip_roll_bearing.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_hip_roll_servo" file="s1v10_r_hip_roll_servo.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_r_hip_yaw_link" file="s1v10_r_hip_yaw_link.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_r_hip_l" file="s1v10_r_hip_l.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_r_hip_yaw_link" file="s1v17_r_hip_yaw_link.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_r_hip_l_reinf" file="s1v17_r_hip_l_reinf.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_hip_pitch_bearing" file="s1v10_r_hip_pitch_bearing.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_r_hip_pitch_cap" file="s1v10_r_hip_pitch_cap.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_hip_pitch_servo" file="s1v10_r_hip_pitch_servo.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_knee_servo" file="s1v10_r_knee_servo.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_r_thigh" file="s1v10_r_thigh.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_r_thigh_cover" file="s1v10_r_thigh_cover.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_r_thigh" file="s1v17_r_thigh.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_ankle_servo" file="s1v10_r_ankle_servo.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_knee_idler" file="s1v10_r_knee_idler.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_r_shin" file="s1v10_r_shin.stl" scale="0.001 0.001 0.001" />
@@ -90,14 +81,12 @@
     <mesh name="s1v10_r_sole_toe" file="s1v10_r_sole_toe.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_hip_roll_bearing" file="s1v10_l_hip_roll_bearing.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_hip_roll_servo" file="s1v10_l_hip_roll_servo.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_l_hip_yaw_link" file="s1v10_l_hip_yaw_link.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_l_hip_l" file="s1v10_l_hip_l.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_l_hip_yaw_link" file="s1v17_l_hip_yaw_link.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_l_hip_l_reinf" file="s1v17_l_hip_l_reinf.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_hip_pitch_bearing" file="s1v10_l_hip_pitch_bearing.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_l_hip_pitch_cap" file="s1v10_l_hip_pitch_cap.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_hip_pitch_servo" file="s1v10_l_hip_pitch_servo.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_knee_servo" file="s1v10_l_knee_servo.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_l_thigh" file="s1v10_l_thigh.stl" scale="0.001 0.001 0.001" />
-    <mesh name="s1v10_l_thigh_cover" file="s1v10_l_thigh_cover.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_l_thigh" file="s1v17_l_thigh.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_ankle_servo" file="s1v10_l_ankle_servo.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_knee_idler" file="s1v10_l_knee_idler.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_shin" file="s1v10_l_shin.stl" scale="0.001 0.001 0.001" />
@@ -105,11 +94,18 @@
     <mesh name="s1v10_l_foot" file="s1v10_l_foot.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_sole_heel" file="s1v10_l_sole_heel.stl" scale="0.001 0.001 0.001" />
     <mesh name="s1v10_l_sole_toe" file="s1v10_l_sole_toe.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_head_cam" file="s1v17_head_cam.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_head_hat" file="s1v17_head_hat.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_cam_rpi_cm3" file="s1v17_cam_rpi_cm3.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_buck_pd_usb_photo" file="s1v17_buck_pd_usb_photo.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_pd_clip_left" file="s1v17_pd_clip_left.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_pd_clip_right" file="s1v17_pd_clip_right.stl" scale="0.001 0.001 0.001" />
+    <mesh name="s1v17_rear_carrier" file="s1v17_rear_carrier.stl" scale="0.001 0.001 0.001" />
   </asset>
   <worldbody>
     <body name="base" pos="0 0 0.1539">
       <freejoint name="root" />
-      <inertial pos="-0.011687 9.9e-05 0.078336" mass="0.439496" fullinertia="0.001036573 0.000976374 0.000421886 1.27e-06 -3.101e-06 -6.72e-07" />
+      <inertial pos="-0.012046 -0.000487 0.08116" mass="0.465174" fullinertia="0.00117384 0.001126026 0.00045297 -8.677e-06 -2.8798e-05 -1.834e-06" />
       <site name="imu" pos="-0.01195 0 0.039" size="0.004" group="4" />
       <geom class="visual" mesh="s1v10_battery_lb020" pos="0 0 -0.1539" rgba="0.169 0.361 0.671 1.0" />
       <geom class="visual" mesh="s1v10_buck_display_photo" pos="0 0 -0.1539" rgba="0.180 0.490 0.310 1.0" />
@@ -121,7 +117,6 @@
       <geom class="visual" mesh="s1v10_l_hip_yaw_servo" pos="0 0 -0.1539" rgba="0.169 0.176 0.192 1.0" />
       <geom class="visual" mesh="s1v10_l_shoulder_bearing" pos="0 0 -0.1539" rgba="0.624 0.635 0.659 1.0" />
       <geom class="visual" mesh="s1v10_l_shoulder_pitch_servo" pos="0 0 -0.1539" rgba="0.169 0.176 0.192 1.0" />
-      <geom class="visual" mesh="s1v10_power_distribution_photo" pos="0 0 -0.1539" rgba="0.180 0.490 0.310 1.0" />
       <geom class="visual" mesh="s1v10_radxa_zero_class" pos="0 0 -0.1539" rgba="0.180 0.490 0.310 1.0" />
       <geom class="visual" mesh="s1v10_r_hip_yaw_bearing" pos="0 0 -0.1539" rgba="0.624 0.635 0.659 1.0" />
       <geom class="visual" mesh="s1v10_r_hip_yaw_servo" pos="0 0 -0.1539" rgba="0.169 0.176 0.192 1.0" />
@@ -130,23 +125,24 @@
       <geom class="visual" mesh="s1v10_u2d2" pos="0 0 -0.1539" rgba="0.169 0.176 0.192 1.0" />
       <geom class="visual" mesh="s1v10_battery_hatch" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
       <geom class="visual" mesh="s1v10_compact_buck_edge_clip" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
-      <geom class="visual" mesh="s1v10_distribution_clip_left" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
-      <geom class="visual" mesh="s1v10_distribution_clip_right" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
-      <geom class="visual" mesh="s1v10_head" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
-      <geom class="visual" mesh="s1v10_head_cap" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
-      <geom class="visual" mesh="s1v10_head_visor" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
       <geom class="visual" mesh="s1v10_imu_slot_adapter" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
       <geom class="visual" mesh="s1v10_led_window" pos="0 0 -0.1539" rgba="0.200 0.851 0.871 1.0" />
-      <geom class="visual" mesh="s1v10_neck" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
       <geom class="visual" mesh="s1v10_pelvis_base" pos="0 0 -0.1539" rgba="0.835 0.843 0.859 1.0" />
       <geom class="visual" mesh="s1v10_pelvis_lid" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
       <geom class="visual" mesh="s1v10_power_button" pos="0 0 -0.1539" rgba="0.784 0.098 0.118 1.0" />
       <geom class="visual" mesh="s1v10_rear_power_cover" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
-      <geom class="visual" mesh="s1v10_slim_front_cover" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
+      <geom class="visual" mesh="s1v17_slim_front_cover" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
       <geom class="visual" mesh="s1v10_torso_back" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
       <geom class="visual" mesh="s1v10_torso_frame_radxa" pos="0 0 -0.1539" rgba="0.835 0.843 0.859 1.0" />
+      <geom class="visual" mesh="s1v17_head_cam" pos="0 0 -0.1539" rgba="0.902 0.906 0.918 1.0" />
+      <geom class="visual" mesh="s1v17_head_hat" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
+      <geom class="visual" mesh="s1v17_cam_rpi_cm3" pos="0 0 -0.1539" rgba="0.180 0.490 0.310 1.0" />
+      <geom class="visual" mesh="s1v17_buck_pd_usb_photo" pos="0 0 -0.1539" rgba="0.180 0.490 0.310 1.0" />
+      <geom class="visual" mesh="s1v17_pd_clip_left" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
+      <geom class="visual" mesh="s1v17_pd_clip_right" pos="0 0 -0.1539" rgba="0.149 0.153 0.165 1.0" />
+      <geom class="visual" mesh="s1v17_rear_carrier" pos="0 0 -0.1539" rgba="0.835 0.843 0.859 1.0" />
       <geom name="trunk_collision" class="collision" pos="-0.01935701 0 0.072275" size="0.05285701 0.04065 0.072575" contype="8" conaffinity="1" />
-      <geom name="head_collision" class="collision" pos="0.0041 0 0.16255" size="0.0214 0.015 0.02225" contype="8" conaffinity="1" />
+      <geom name="head_collision" class="collision" pos="0.00375 0 0.1656" size="0.02325 0.0205 0.0225" contype="8" conaffinity="1" />
       <body name="link_2" pos="0 -0.0431 0.1295">
         <joint name="T1" class="servo_xc330_m288" axis="0 1 0" range="-3.141593 1.570796" />
         <inertial pos="0.000357 -0.010953 -0.001288" mass="0.029757" fullinertia="5.045e-06 5.519e-06 2.99e-06 1.1e-08 1.14e-07 -2.03e-07" />
@@ -191,23 +187,21 @@
       </body>
       <body name="link_10" pos="0 -0.02 0">
         <joint name="T7" class="servo_xc330_m288" axis="0 0 1" range="-0.610865 0.349066" />
-        <inertial pos="0.001099 0 -0.018814" mass="0.034045" fullinertia="5.156e-06 6.591e-06 4.021e-06 0 -4.79e-07 0" />
+        <inertial pos="0.001247 0 -0.018719" mass="0.033811" fullinertia="5.154e-06 6.551e-06 3.94e-06 0 -4.55e-07 0" />
         <geom class="visual" mesh="s1v10_r_hip_roll_bearing" pos="0 0.02 -0.1539" rgba="0.624 0.635 0.659 1.0" />
         <geom class="visual" mesh="s1v10_r_hip_roll_servo" pos="0 0.02 -0.1539" rgba="0.169 0.176 0.192 1.0" />
-        <geom class="visual" mesh="s1v10_r_hip_yaw_link" pos="0 0.02 -0.1539" rgba="0.902 0.906 0.918 1.0" />
+        <geom class="visual" mesh="s1v17_r_hip_yaw_link" pos="0 0.02 -0.1539" rgba="0.902 0.906 0.918 1.0" />
         <body name="link_11" pos="0 0 -0.0144">
           <joint name="T9" class="servo_xc330_m288" axis="1 0 0" range="-0.436332 0.244346" />
-          <inertial pos="0.011424 -0.011975 0" mass="0.005957" fullinertia="9.05e-07 6.56e-07 1.147e-06 -3.43e-07 0 0" />
-          <geom class="visual" mesh="s1v10_r_hip_l" pos="0 0.02 -0.1395" rgba="0.902 0.906 0.918 1.0" />
+          <inertial pos="0.013355 -0.012409 -0.001646" mass="0.007724" fullinertia="1.194e-06 8.84e-07 1.324e-06 -3.31e-07 -3e-08 -8.3e-08" />
+          <geom class="visual" mesh="s1v17_r_hip_l_reinf" pos="0 0.02 -0.1395" rgba="0.902 0.906 0.918 1.0" />
           <body name="link_12" pos="0 -0.039 0">
             <joint name="T11" class="servo_xc330_m288" axis="0 1 0" range="-1.745329 0.785398" />
-            <inertial pos="0.00306 0.010123 -0.035455" mass="0.075185" fullinertia="7.5168e-05 6.9719e-05 1.8467e-05 -1.527e-06 3.885e-06 1.6038e-05" />
+            <inertial pos="0.002729 0.010723 -0.036517" mass="0.071691" fullinertia="7.1834e-05 6.7181e-05 1.6626e-05 -1.644e-06 4.252e-06 1.4747e-05" />
             <geom class="visual" mesh="s1v10_r_hip_pitch_bearing" pos="0 0.059 -0.1395" rgba="0.624 0.635 0.659 1.0" />
-            <geom class="visual" mesh="s1v10_r_hip_pitch_cap" pos="0 0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
             <geom class="visual" mesh="s1v10_r_hip_pitch_servo" pos="0 0.059 -0.1395" rgba="0.169 0.176 0.192 1.0" />
             <geom class="visual" mesh="s1v10_r_knee_servo" pos="0 0.059 -0.1395" rgba="0.169 0.176 0.192 1.0" />
-            <geom class="visual" mesh="s1v10_r_thigh" pos="0 0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
-            <geom class="visual" mesh="s1v10_r_thigh_cover" pos="0 0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
+            <geom class="visual" mesh="s1v17_r_thigh" pos="0 0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
             <geom name="right_thigh_collision" class="collision" pos="0.00375 0.01085 -0.03330888" size="0.01825 0.02465 0.04589112" contype="4" conaffinity="3" />
             <body name="link_13" pos="-0.006 0.019 -0.069">
               <joint name="T13" class="servo_xc330_m288" axis="0 1 0" range="0 2.827433" />
@@ -238,23 +232,21 @@
       </body>
       <body name="link_16" pos="0 0.02 0">
         <joint name="T8" class="servo_xc330_m288" axis="0 0 1" range="-0.349066 0.610865" />
-        <inertial pos="0.001099 0 -0.018814" mass="0.034045" fullinertia="5.156e-06 6.591e-06 4.021e-06 0 -4.79e-07 0" />
+        <inertial pos="0.001247 0 -0.018719" mass="0.033811" fullinertia="5.154e-06 6.551e-06 3.94e-06 0 -4.55e-07 0" />
         <geom class="visual" mesh="s1v10_l_hip_roll_bearing" pos="0 -0.02 -0.1539" rgba="0.624 0.635 0.659 1.0" />
         <geom class="visual" mesh="s1v10_l_hip_roll_servo" pos="0 -0.02 -0.1539" rgba="0.169 0.176 0.192 1.0" />
-        <geom class="visual" mesh="s1v10_l_hip_yaw_link" pos="0 -0.02 -0.1539" rgba="0.902 0.906 0.918 1.0" />
+        <geom class="visual" mesh="s1v17_l_hip_yaw_link" pos="0 -0.02 -0.1539" rgba="0.902 0.906 0.918 1.0" />
         <body name="link_17" pos="0 0 -0.0144">
           <joint name="T10" class="servo_xc330_m288" axis="1 0 0" range="-0.244346 0.436332" />
-          <inertial pos="0.011424 0.011975 0" mass="0.005957" fullinertia="9.05e-07 6.56e-07 1.147e-06 3.43e-07 0 0" />
-          <geom class="visual" mesh="s1v10_l_hip_l" pos="0 -0.02 -0.1395" rgba="0.902 0.906 0.918 1.0" />
+          <inertial pos="0.013355 0.012409 -0.001646" mass="0.007724" fullinertia="1.194e-06 8.84e-07 1.324e-06 3.31e-07 -3e-08 8.3e-08" />
+          <geom class="visual" mesh="s1v17_l_hip_l_reinf" pos="0 -0.02 -0.1395" rgba="0.902 0.906 0.918 1.0" />
           <body name="link_18" pos="0 0.039 0">
             <joint name="T12" class="servo_xc330_m288" axis="0 1 0" range="-1.745329 0.785398" />
-            <inertial pos="0.00306 -0.010123 -0.035455" mass="0.075185" fullinertia="7.5168e-05 6.9719e-05 1.8467e-05 1.527e-06 3.885e-06 -1.6038e-05" />
+            <inertial pos="0.002729 -0.010723 -0.036517" mass="0.071691" fullinertia="7.1834e-05 6.7181e-05 1.6626e-05 1.644e-06 4.252e-06 -1.4747e-05" />
             <geom class="visual" mesh="s1v10_l_hip_pitch_bearing" pos="0 -0.059 -0.1395" rgba="0.624 0.635 0.659 1.0" />
-            <geom class="visual" mesh="s1v10_l_hip_pitch_cap" pos="0 -0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
             <geom class="visual" mesh="s1v10_l_hip_pitch_servo" pos="0 -0.059 -0.1395" rgba="0.169 0.176 0.192 1.0" />
             <geom class="visual" mesh="s1v10_l_knee_servo" pos="0 -0.059 -0.1395" rgba="0.169 0.176 0.192 1.0" />
-            <geom class="visual" mesh="s1v10_l_thigh" pos="0 -0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
-            <geom class="visual" mesh="s1v10_l_thigh_cover" pos="0 -0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
+            <geom class="visual" mesh="s1v17_l_thigh" pos="0 -0.059 -0.1395" rgba="0.902 0.906 0.918 1.0" />
             <geom name="left_thigh_collision" class="collision" pos="0.00375 -0.01085 -0.03330888" size="0.01825 0.02465 0.04589112" contype="2" conaffinity="5" />
             <body name="link_19" pos="-0.006 -0.019 -0.069">
               <joint name="T14" class="servo_xc330_m288" axis="0 1 0" range="0 2.827433" />
